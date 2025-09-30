@@ -8,7 +8,7 @@ import lombok.Data;
 
 @Data
 
-public class ProductoDto {
+public class    ProductoDto {
 
 
     private Integer id;
